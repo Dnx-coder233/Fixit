@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FixIt – Find trusted technicians</title><link rel="stylesheet" href="/style.css"></head><body>
+<div class="auth">
+  <section class="hero"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="logo"><i>🛠</i> FixIt</div>
+    <div><h1>Skilled help, right when you need it.</h1><p>Find verified plumbers, electricians, cleaners and more. Every professional is reviewed and approved by our team.</p></div>
+    <div class="chips"><span>🚰 Plumbers</span><span>⚡ Electricians</span><span>🧹 Cleaners</span><span>🎨 Painters</span><span>❄️ AC Technicians</span></div>
+  </section>
+  <section class="panel"><div class="card" id="card">
+    <div id="roleTabs" class="tabs" data-i="0"><span class="slider"></span><button data-r="customer" class="on" type="button">I need a technician</button><button data-r="provider" type="button">I'm a service provider</button></div>
+
+    <form id="v-login" class="view" autocomplete="on"><h2>Welcome back</h2><p class="sub" id="loginSub">Sign in to find and book trusted technicians.</p>
+      <label for="le">Email</label><input id="le" type="email" required autocomplete="username" placeholder="you@example.com">
+      <label for="lp">Password</label><div><input id="lp" type="password" required autocomplete="current-password" placeholder="••••••••••"></div>
+      <div class="msg hidden"></div><button class="btn block">Sign in</button>
+      <div class="links"><button type="button" class="lnk" data-go="forgot">Forgot password?</button><button type="button" class="lnk" data-go="signup">Create account</button></div></form>
+
+    <form id="v-signup" class="view hidden" autocomplete="on"><h2>Create your account</h2><p class="sub" id="signupSub">Join as a customer. An admin approves new accounts.</p>
+      <label>Full name</label><input id="sn" required maxlength="80" autocomplete="name">
+      <div class="row"><div><label>Email</label><input id="se" type="email" required autocomplete="email"></div><div><label>Phone</label><input id="sph" type="tel" required autocomplete="tel"></div></div>
+      <div id="provFields" class="hidden"><div class="row"><div><label>Service</label><select id="sc"></select></div><div><label>City</label><input id="sci" maxlength="60" placeholder="e.g. Lagos"></div></div>
+      <div class="row"><div><label>Area</label><input id="sa" maxlength="60" placeholder="e.g. Ikeja"></div><div><label>WhatsApp (optional)</label><input id="sw" type="tel" maxlength="25" placeholder="0803 000 0000"></div></div>
+      <label>About your work</label><textarea id="sb" maxlength="500" placeholder="Years of experience, what you do best…"></textarea></div>
+      <label>Password</label><div><input id="sp" type="password" required autocomplete="new-password"></div><div class="hint">10+ characters with letters and numbers.</div>
+      <div class="msg hidden"></div><button class="btn block">Create account</button>
+      <div class="links"><span></span><button type="button" class="lnk" data-go="login">Already registered? Sign in</button></div></form>
+
+    <form id="v-forgot" class="view hidden"><h2>Reset password</h2><p class="sub">Enter your email and we'll send you a reset link.</p>
+      <label>Email</label><input id="fe" type="email" required autocomplete="email">
+      <div class="msg hidden"></div><button class="btn block">Send reset link</button>
+      <div class="links"><button type="button" class="lnk" data-go="login">← Back to sign in</button><span></span></div></form>
+
+    <form id="v-reset" class="view hidden"><h2>Choose a new password</h2><p class="sub">Pick something strong you haven't used before.</p>
+      <label>New password</label><div><input id="rp" type="password" required autocomplete="new-password"></div><div class="hint">10+ characters with letters and numbers.</div>
+      <div class="msg hidden"></div><button class="btn block">Update password</button></form>
+  </div></section>
+</div>
+<script src="/common.js"></script><script src="/auth.js"></script></body></html>
