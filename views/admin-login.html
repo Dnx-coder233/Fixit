@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>FixIt Admin</title><link rel="stylesheet" href="/style.css"></head><body>
+<div class="auth"><section class="hero"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="logo"><i>🛡</i> FixIt Admin</div><div><h1>Control centre</h1><p>Approve accounts, review jobs and assign the right professional.</p></div><div></div></section>
+<section class="panel"><div class="card">
+<form id="v-setup" class="view hidden"><span class="adminbadge">🔑 First-time setup</span><h2>Create the admin account</h2><p class="sub">This email becomes the admin email. Password resets are sent to it.</p>
+<label>Setup code</label><input id="sc" required autocomplete="off" placeholder="Your secret setup code">
+<label>Your name</label><input id="sn" maxlength="80" autocomplete="name"><label>Admin email</label><input id="se" type="email" required autocomplete="username">
+<label>Password</label><div><input id="sp" type="password" required autocomplete="new-password"></div><div class="hint">10+ characters with letters and numbers.</div>
+<div class="msg hidden"></div><button class="btn block">Create admin account</button></form>
+<form id="v-login" class="view hidden"><span class="adminbadge">🔒 Restricted access</span><h2>Administrator sign in</h2><p class="sub">Authorised personnel only. Attempts are rate-limited.</p>
+<label>Admin email</label><input id="le" type="email" required autocomplete="username"><label>Password</label><div><input id="lp" type="password" required autocomplete="current-password"></div>
+<div class="msg hidden"></div><button class="btn block">Sign in</button><div class="links"><button type="button" class="lnk" data-go="forgot">Forgot password?</button><span></span></div></form>
+<form id="v-forgot" class="view hidden"><h2>Reset admin password</h2><p class="sub">A reset link is sent to the admin email.</p><label>Admin email</label><input id="fe" type="email" required>
+<div class="msg hidden"></div><button class="btn block">Send reset link</button><div class="links"><button type="button" class="lnk" data-go="login">← Back</button><span></span></div></form>
+<form id="v-reset" class="view hidden"><h2>New admin password</h2><p class="sub">Use a long, unique password.</p><label>New password</label><div><input id="rp" type="password" required autocomplete="new-password"></div><div class="hint">10+ characters with letters and numbers.</div>
+<div class="msg hidden"></div><button class="btn block">Update password</button></form>
+</div></section></div><script src="/common.js"></script><script src="/admin-login.js"></script></body></html>
