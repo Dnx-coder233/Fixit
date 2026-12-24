@@ -1,0 +1,22 @@
+{
+  "name": "fixit",
+  "version": "1.0.0",
+  "description": "Technician marketplace with admin approval portal",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "nodemailer": "^10.6.10"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
